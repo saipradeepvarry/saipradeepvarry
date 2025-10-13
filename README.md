@@ -4,10 +4,6 @@
 </p>
 
 <!-- Profile Banner -->
-<p align="center">
-  <img src="https://res.cloudinary.com/djlhr4ycg/image/upload/v1759987121/Portfolio_pn87ve.jpg" alt="Sai Pradeep Banner" width="100%" />
-</p>
-
 ---
 
 <h3 align="center">🚀 Passionate Full-Stack Web Developer | MCA Student at Aditya University</h3>
