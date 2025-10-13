@@ -1,8 +1,4 @@
 <!-- Profile Banner -->
-<p align="center">
-  <img src="https://res.cloudinary.com/djlhr4ycg/image/upload/v1759987121/Portfolio_pn87ve.jpg" alt="Sai Pradeep Banner" width="100%" />
-</p>
-
 <h1 align="center">Hi 👋, I'm <span style="color:#00BFFF;">Sai Pradeep Varri</span></h1>
 <h3 align="center">🚀 Full-Stack Web Developer | MCA Student at Aditya University</h3>
 
