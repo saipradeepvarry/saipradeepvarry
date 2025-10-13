@@ -136,8 +136,14 @@
 
 ---
 
-<!-- 🐍 3D Contribution Snake Animation -->
+<!-- Footer -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/saipradeepvarry/saipradeepvarry/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+  ❤️ Thank you for visiting my GitHub profile!  
+  <br />
+  🚀 Keep learning, keep building!  
+  <br />
+  📫 Connect with me on LinkedIn or via email.
 </p>
+
+
 
