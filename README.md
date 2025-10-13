@@ -1,75 +1,65 @@
+<!-- 🌟 Animated Header -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=30&pause=1000&color=00BFFF&center=true&vCenter=true&width=550&lines=Hi+There!+👋;I'm+Sai+Pradeep+Varri!;Full+Stack+Web+Developer;MCA+Student+at+Aditya+University" alt="Typing Animation" />
+</p>
+
 <!-- Profile Banner -->
-<h1 align="center">Hi 👋, I'm <span style="color:#00BFFF;">Sai Pradeep Varri</span></h1>
-<h3 align="center">🚀 Full-Stack Web Developer | MCA Student at Aditya University</h3>
+<p align="center">
+  <img src="https://res.cloudinary.com/djlhr4ycg/image/upload/v1759987121/Portfolio_pn87ve.jpg" alt="Sai Pradeep Banner" width="100%" />
+</p>
+
+---
+
+<h3 align="center">🚀 Passionate Full-Stack Web Developer | MCA Student at Aditya University</h3>
 
 <p align="center">
-  <a href="mailto:saipradeepvarry79979@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/saipradeepvarry79979/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/saipradeepvarry"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
-  <a href="https://www.instagram.com/pradeepsai799/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+  <a href="mailto:saipradeepvarry79979@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/saipradeepvarry79979/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/saipradeepvarry"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.instagram.com/pradeepsai799/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
 ---
 
 ### 🧑‍💻 **About Me**
 
-> Self-motivated and results-driven professional with a passion for exceeding expectations.  
-> With a solid background in **Full-Stack Development**, I consistently demonstrate strong analytical and problem-solving skills, coupled with a proactive approach to project management.  
-> I thrive in fast-paced environments and adapt quickly while delivering high-quality results.
+> A self-driven and creative developer with a strong focus on building impactful digital solutions.  
+> I love blending design, functionality, and innovation to create modern and user-friendly experiences.
 
-- 🎓 **MCA Student** at *Aditya University, Kakinada (2024–2026)*
-- 🧩 **Frontend Developer Intern** at *Explorers Company Pvt. Ltd.*
-- 💡 Actively learning **Cloud Computing & AI-based Web Solutions**
-- 🧠 Always exploring **React.js**, **Node.js**, and modern web technologies
-- 📍 From *Srikakulam, Andhra Pradesh, India*
-- 📞 Reach me at: **[saipradeepvarry79979@gmail.com](mailto:saipradeepvarry79979@gmail.com)**
+- 🎓 **MCA Student** – Aditya University, Kakinada *(2024–2026)*
+- 💼 **Frontend Developer Intern** – Explorers Company Pvt. Ltd.
+- 🧠 Currently exploring **React.js**, **Node.js**, and **Cloud Technologies**
+- 💡 Passionate about **AI-based Web Applications**
+- 🌍 Based in *Srikakulam, Andhra Pradesh, India*
+- 📫 Reach me at: [saipradeepvarry79979@gmail.com](mailto:saipradeepvarry79979@gmail.com)
 
 ---
 
 ### ⚙️ **Tech Stack**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,mongodb,git,vscode,express" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,mongodb,express,git,vscode,github" />
 </p>
 
 ---
 
-### 🧾 **Education**
+### 🎓 **Education Journey**
 
-**🎓 MCA – Aditya University, Kakinada (2024–2026)**  
-> Focused on advanced programming, AI, cloud computing, and collaborative projects.
-
-**💻 B.Sc. in Computer Science – Dr. B.R. Ambedkar University (2021–2024)**  
-> Built a strong foundation in software development and database management.
-
-**📘 Higher Secondary – Government Junior College (Men), Srikakulam (2019–2021)**  
-> Specialized in Mathematics, Physics, and Chemistry.
+🎓 **MCA – Aditya University, Kakinada (2024–2026)**  
+💻 **B.Sc (Computer Science) – Dr. B.R. Ambedkar University (2021–2024)**  
+📘 **HSC – Govt Junior College (Men), Srikakulam (2019–2021)**  
 
 ---
 
 ### 🧠 **Trainings & Certifications**
 
 **🎯 NxTWave – Full Stack Development (Ongoing)**  
-Hands-on learning in React.js, Node.js, and real-world projects.
+**🔐 Cyber Security – Coursera (91.94%)**  
+**📊 Business Intelligence & Analytics – Coursera (88.16%)**
 
-**🔐 Cyber Security (Coursera)** – *Score: 91.94%*  
-> Data & Network Security, Risk Management, and Threat Analysis.
-
-**📊 Business Intelligence & Analytics (Coursera)** – *Score: 88.16%*  
-> Predictive Modeling, NLP, and Data-Driven Decision Making.
-
----
-
-### 🏆 **Key Certifications**
-
-| Certificate | Issued By |
-|--------------|------------|
-| [Static Website](https://res.cloudinary.com/djlhr4ycg/image/upload/v1703014601/OSAIMYFYAM_page-0001_kpystz.jpg) | NxTWave |
-| [Responsive Website](https://res.cloudinary.com/djlhr4ycg/image/upload/v1703014840/EIJNGFVGWE_page-0001_meyxmr.jpg) | NxTWave |
-| [Python Foundation](https://res.cloudinary.com/djlhr4ycg/image/upload/v1703015013/ANWTAHXOLX_page-0001_wfiwm8.jpg) | NxTWave |
-| [Dynamic Web App](https://res.cloudinary.com/djlhr4ycg/image/upload/v1703015126/ZQZHQFMTZF_page-0001_sks1cm.jpg) | NxTWave |
-| [Node.js](https://res.cloudinary.com/djlhr4ycg/image/upload/v1703015321/MUJDRNHJZB_page-0001_fcdpyy.jpg) | NxTWave |
-| [React.js](https://res.cloudinary.com/djlhr4ycg/image/upload/v1703015537/XSMZSDKOUD_1__page-0001_gmcxvk.jpg) | NxTWave |
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=saipradeepvarry&theme=onestar&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies"/>
+</p>
 
 ---
 
@@ -77,19 +67,22 @@ Hands-on learning in React.js, Node.js, and real-world projects.
 
 | Project | Preview | Link |
 |----------|----------|------|
-| 🗺️ Tourism Course | ![Tourism Course](https://res.cloudinary.com/djlhr4ycg/image/upload/v1760075432/Screenshot_2025-10-10_111319_pdp0a9.png) | [View Live](https://explorescompany.netlify.app/) |
-| 🤝 CommunionHub | ![CommunionHub](https://res.cloudinary.com/djlhr4ycg/image/upload/v1760075738/Screenshot_2025-10-10_112508_wfavtx.png) | [View Live](https://communionhub-indol.vercel.app/) |
-| ⚙️ CollabTool | ![CollabTool](https://res.cloudinary.com/djlhr4ycg/image/upload/v1760348569/Screenshot_2025-10-13_151219_adqslx.png) | [View Live](https://realtime-collaboration-tool-ltjh.vercel.app/) |
-| ⏰ Time Zone Converter | ![Time Zone](https://res.cloudinary.com/djlhr4ycg/image/upload/v1733667040/Screenshot_2024-12-08_194025_rjbjve.png) | [View Live](https://time-zone-converter-jade.vercel.app/) |
+| 🗺️ **Tourism Course** | ![Tourism](https://res.cloudinary.com/djlhr4ycg/image/upload/v1760075432/Screenshot_2025-10-10_111319_pdp0a9.png) | [🌐 Live Demo](https://explorescompany.netlify.app/) |
+| 🤝 **CommunionHub** | ![Hub](https://res.cloudinary.com/djlhr4ycg/image/upload/v1760075738/Screenshot_2025-10-10_112508_wfavtx.png) | [🌐 Live Demo](https://communionhub-indol.vercel.app/) |
+| ⚙️ **CollabTool** | ![Collab](https://res.cloudinary.com/djlhr4ycg/image/upload/v1760348569/Screenshot_2025-10-13_151219_adqslx.png) | [🌐 Live Demo](https://realtime-collaboration-tool-ltjh.vercel.app/) |
+| ⏰ **Time Zone Converter** | ![Time](https://res.cloudinary.com/djlhr4ycg/image/upload/v1733667040/Screenshot_2024-12-08_194025_rjbjve.png) | [🌐 Live Demo](https://time-zone-converter-jade.vercel.app/) |
 
 ---
 
-### 📊 **GitHub Analytics**
+### 📊 **GitHub Stats & Activity**
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saipradeepvarry&show_icons=true&theme=radical" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saipradeepvarry&theme=radical" alt="GitHub streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saipradeepvarry&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=saipradeepvarry&show_icons=true&theme=radical&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saipradeepvarry&theme=radical&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saipradeepvarry&theme=tokyo-night" width="95%"/>
 </p>
 
 ---
@@ -105,6 +98,14 @@ Hands-on learning in React.js, Node.js, and real-world projects.
 
 ---
 
-### ✨ *Quote I Believe In*
-> “Code. Create. Inspire.” 💫  
+### ✨ **Quote I Believe In**
+
+> *"Code. Create. Inspire."* 💫  
 > — *Sai Pradeep Varri*
+
+---
+
+<!-- 3D Contribution Snake Animation -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saipradeepvarry/saipradeepvarry/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+</p>
