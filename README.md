@@ -315,7 +315,59 @@ Outside my day-to-day operations work in the Retirement Services and Benefits do
 ### Auto-Synced GitHub Repositories
 
 <!-- PROJECTS:START -->
-<sub>Run the <b>Auto-Update Profile, Tenure &amp; Projects</b> workflow in the <b>Actions</b> tab to generate your live repository cards and latest public repos table automatically.</sub>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/saipradeepvarry/AgroTech-AI">
+        <img src="./assets/project-cards/agrotech-ai.svg" alt="AgroTech-AI" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://saipradeepvarry.netlify.app/">
+        <img src="./assets/project-cards/my-portfolio.svg" alt="My-Portfolio-" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://applenavbar79.ccbp.tech/">
+        <img src="./assets/project-cards/apple-navbar.svg" alt="Apple-Navbar" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://saipradeepvarry-pearl.vercel.app">
+        <img src="./assets/project-cards/pradeep-s_portfolio.svg" alt="Pradeep-s_Portfolio" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/saipradeepvarry/DemoBranch">
+        <img src="./assets/project-cards/demobranch.svg" alt="DemoBranch" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://nomisscrew.vercel.app">
+        <img src="./assets/project-cards/nomisscrew.svg" alt="NoMissCrew" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+#### Latest Public Repositories (Auto-Synced)
+
+| Repository | Description | Language | Stars | Updated |
+| :--- | :--- | :---: | :---: | :---: |
+| [**Pradeep-s_Portfolio**](https://github.com/saipradeepvarry/Pradeep-s_Portfolio) | Explore repository | `JavaScript` | 1 | Dec 2026 · [Live](https://saipradeepvarry-pearl.vercel.app) |
+| [**AgroTech-AI**](https://github.com/saipradeepvarry/AgroTech-AI) `NEW` | Revolutionizing agriculture through intelligent insights. From… | `JavaScript` | 0 | Dec 2026 |
+| [**DemoBranch**](https://github.com/saipradeepvarry/DemoBranch) | Explore repository | — | 0 | Nov 2025 |
+| [**NoMissCrew**](https://github.com/saipradeepvarry/NoMissCrew) | Explore repository | `TypeScript` | 0 | Oct 2025 · [Live](https://nomisscrew.vercel.app) |
+| [**My-Portfolio-**](https://github.com/saipradeepvarry/My-Portfolio-) | If you'd like to use this portfolio as a template for your own, feel… | `JavaScript` | 2 | Oct 2025 · [Live](https://saipradeepvarry.netlify.app/) |
+| [**Agile_Project**](https://github.com/saipradeepvarry/Agile_Project) | Explore repository | — | 0 | Sep 2025 |
+| [**Realtime_Collaboration_Tool**](https://github.com/saipradeepvarry/Realtime_Collaboration_Tool) | Explore repository | `JavaScript` | 0 | Apr 2025 · [Live](https://realtime-collaboration-tool-ltjh.vercel.app/) |
+| [**real_time_tool_backend**](https://github.com/saipradeepvarry/real_time_tool_backend) | Explore repository | `JavaScript` | 0 | Mar 2025 |
+
+<sub>Auto-updated via GitHub Actions — new public repositories on <b>@saipradeepvarry</b> appear here automatically.</sub>
 <!-- PROJECTS:END -->
 
 <p align="center">
@@ -401,7 +453,11 @@ Outside my day-to-day operations work in the Retirement Services and Benefits do
 
 <!-- CONTRIB_3D:START -->
 <p align="center">
-  <sub>3D Isometric Contribution Skyline generates automatically once you run the <code>GitHub-Profile-3D-Contrib</code> workflow in the <b>Actions</b> tab.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
+    <img alt="3D Isometric GitHub Contribution Skyline" src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" />
+  </picture>
 </p>
 <!-- CONTRIB_3D:END -->
 
@@ -418,7 +474,14 @@ Outside my day-to-day operations work in the Retirement Services and Benefits do
 ### Recent GitHub Activity
 
 <!-- ACTIVITY:START -->
-<sub>Recent commits, new repositories, pull requests, and stars populate automatically after the first workflow sync.</sub>
+| Type | Activity | Date |
+| :---: | :--- | :---: |
+| Push | Pushed **1** commit to [Pradeep-s_Portfolio](https://github.com/saipradeepvarry/Pradeep-s_Portfolio) | Dec 13 |
+| Push | Pushed **1** commit to [Pradeep-s_Portfolio](https://github.com/saipradeepvarry/Pradeep-s_Portfolio) | Dec 12 |
+| Push | Pushed **1** commit to [Pradeep-s_Portfolio](https://github.com/saipradeepvarry/Pradeep-s_Portfolio) | Dec 13 |
+| Push | Pushed **1** commit to [AgroTech-AI](https://github.com/saipradeepvarry/AgroTech-AI) | Dec 13 |
+| Create | Created branch `main` in [AgroTech-AI](https://github.com/saipradeepvarry/AgroTech-AI) | Dec 13 |
+| Push | Pushed **1** commit to [Pradeep-s_Portfolio](https://github.com/saipradeepvarry/Pradeep-s_Portfolio) | Dec 12 |
 <!-- ACTIVITY:END -->
 
 <p align="center">
