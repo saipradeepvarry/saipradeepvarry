@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 296" width="960" height="296" role="img" aria-label="Developer Identity Terminal for Sai Pradeep Varry">
+  <defs>
+    <linearGradient id="term-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C1B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="term-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#17203F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="term-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="term-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <animate attributeName="x1" values="-100%;130%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;230%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="term-clip">
+      <rect x="10" y="8" width="936" height="276" rx="16"/>
+    </clipPath>
+    <style>
+      .tm-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace; font-size: 14px; }
+      .tm-hdr { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; font-size: 11.5px; font-weight: 600; }
+      .tm-blink { animation: tmBlink 1.1s steps(1) infinite; }
+      @keyframes tmBlink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- Subtle 3D Backplate -->
+  <rect x="16" y="14" width="936" height="276" rx="16" fill="#00D4FF" fill-opacity="0.06" stroke="#3B82F6" stroke-opacity="0.2"/>
+
+  <g clip-path="url(#term-clip)">
+    <rect x="10" y="8" width="936" height="276" rx="16" fill="url(#term-bg)"/>
+    <rect x="10" y="8" width="936" height="38" fill="url(#term-hdr)"/>
+    <rect x="10" y="8" width="936" height="276" fill="url(#term-sheen)"/>
+
+    <!-- Window Bar -->
+    <circle cx="34" cy="27" r="5.5" fill="#FF5F56"/>
+    <circle cx="54" cy="27" r="5.5" fill="#FFBD2E"/>
+    <circle cx="74" cy="27" r="5.5" fill="#27C93F"/>
+    <text x="478" y="31" text-anchor="middle" fill="#94A3B8" class="tm-hdr">saipradeep@trinet-dev ~ whoami --profile</text>
+    <line x1="10" y1="46" x2="946" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Terminal Lines -->
+    <g class="tm-mono" transform="translate(46, 0)">
+      <text y="78" fill="#64748B">$ cat ~/identity.env</text>
+
+      <text y="108"><tspan fill="#38BDF8" font-weight="700">USER     </tspan><tspan fill="#64748B">:</tspan>  <tspan fill="#F8FAFC">Sai Pradeep Varry</tspan></text>
+      <text y="134"><tspan fill="#38BDF8" font-weight="700">ROLE     </tspan><tspan fill="#64748B">:</tspan>  <tspan fill="#E2E8F0">Associate Analyst</tspan></text>
+      <text y="160"><tspan fill="#38BDF8" font-weight="700">COMPANY  </tspan><tspan fill="#64748B">:</tspan>  <tspan fill="#A5B4FC">TriNet</tspan> <tspan fill="#64748B">(Global Technology Centre India)</tspan></text>
+      <text y="186"><tspan fill="#38BDF8" font-weight="700">FOCUS    </tspan><tspan fill="#64748B">:</tspan>  <tspan fill="#E2E8F0">Full-Stack Development</tspan></text>
+      <text y="212"><tspan fill="#38BDF8" font-weight="700">INTERESTS</tspan><tspan fill="#64748B">:</tspan>  <tspan fill="#7DD3FC">AI</tspan> <tspan fill="#475569">|</tspan> <tspan fill="#93C5FD">Automation</tspan> <tspan fill="#475569">|</tspan> <tspan fill="#C4B5FD">Web Technologies</tspan></text>
+      <text y="238"><tspan fill="#38BDF8" font-weight="700">STATUS   </tspan><tspan fill="#64748B">:</tspan>  <tspan fill="#4ADE80">Building and Learning</tspan></text>
+
+      <text y="266"><tspan fill="#22C55E">➜</tspan> <tspan fill="#60A5FA">~</tspan> <tspan fill="#CBD5E1">_</tspan></text>
+      <rect class="tm-blink" x="34" y="253" width="9" height="16" rx="1.5" fill="#00D4FF"/>
+    </g>
+
+    <!-- Right-side Floating Identity Cube -->
+    <g transform="translate(838, 152)" opacity="0.88">
+      <polygon points="0,-34 32,-17 0,0 -32,-17" fill="#00D4FF" fill-opacity="0.22" stroke="#7DD3FC" stroke-width="1"/>
+      <polygon points="-32,-17 0,0 0,36 -32,19" fill="#1D4ED8" fill-opacity="0.32" stroke="#60A5FA" stroke-width="1"/>
+      <polygon points="32,-17 0,0 0,36 32,19" fill="#6D28D9" fill-opacity="0.32" stroke="#A78BFA" stroke-width="1"/>
+      <text x="0" y="56" text-anchor="middle" fill="#64748B" font-family="Consolas, monospace" font-size="10.5">HYD · IN</text>
+      <animateTransform attributeName="transform" type="translate" values="838,152;838,144;838,152" dur="5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <rect x="10" y="8" width="936" height="276" rx="16" fill="none" stroke="url(#term-border)" stroke-width="1.5"/>
+</svg>

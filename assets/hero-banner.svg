@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="hero-a11y-title hero-a11y-desc">
+  <title id="hero-a11y-title">Sai Pradeep Varry — Associate Benefits Support Services Analyst, Full-Stack Developer, AI Enthusiast</title>
+  <desc id="hero-a11y-desc">Futuristic dark navy hero banner featuring a 3D perspective grid, floating developer workspace and geometric crystal illustrations, and TriNet Global Technology Centre India identity.</desc>
+  <defs>
+    <linearGradient id="hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#070E22"/>
+      <stop offset="100%" stop-color="#0F0B2E"/>
+    </linearGradient>
+
+    <radialGradient id="hero-nebula-cyan" cx="18%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-nebula-blue" cx="50%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-nebula-violet" cx="84%" cy="32%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="hero-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="30%" stop-color="#7DD3FC"/>
+      <stop offset="58%" stop-color="#60A5FA"/>
+      <stop offset="82%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+      <animate attributeName="x1" values="-40%;80%;-40%" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="60%;180%;60%" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="hero-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="hero-horizon-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#00D4FF" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#3B82F6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hero-floor-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050A1B" stop-opacity="1"/>
+      <stop offset="28%" stop-color="#050A1B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050A1B" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hero-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <linearGradient id="hero-cube-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="hero-cube-left" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="hero-cube-right" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <filter id="hero-glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="hero-title-glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="1200" height="380" rx="22"/>
+    </clipPath>
+    <clipPath id="hero-floor-clip">
+      <rect x="0" y="238" width="1200" height="142"/>
+    </clipPath>
+
+    <style>
+      .h-name {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Roboto, sans-serif;
+        font-weight: 800;
+        letter-spacing: 3.5px;
+      }
+      .h-role {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-weight: 500;
+        letter-spacing: 0.6px;
+      }
+      .h-mono {
+        font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, monospace;
+        font-weight: 600;
+        letter-spacing: 0.7px;
+      }
+      .h-float-a { animation: heroFloatA 6.5s ease-in-out infinite; }
+      .h-float-b { animation: heroFloatB 7.2s ease-in-out infinite; }
+      .h-twinkle-1 { animation: heroTwinkle 3.8s ease-in-out infinite; }
+      .h-twinkle-2 { animation: heroTwinkle 5.1s ease-in-out infinite 1.2s; }
+      .h-pulse { animation: heroPulse 2.4s ease-in-out infinite; }
+      @keyframes heroFloatA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes heroFloatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(10px); }
+      }
+      @keyframes heroTwinkle {
+        0%, 100% { opacity: 0.18; }
+        50% { opacity: 0.85; }
+      }
+      @keyframes heroPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.38; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Base Atmospheric Dark Canvas -->
+    <rect width="1200" height="380" fill="url(#hero-bg)"/>
+    <rect width="1200" height="380" fill="url(#hero-nebula-cyan)"/>
+    <rect width="1200" height="380" fill="url(#hero-nebula-blue)"/>
+    <rect width="1200" height="380" fill="url(#hero-nebula-violet)"/>
+
+    <!-- Subtle Dot Matrix Backdrop -->
+    <g fill="#94A3B8" opacity="0.14">
+      <circle cx="90" cy="52" r="1.2"/><circle cx="170" cy="52" r="1.2"/><circle cx="250" cy="52" r="1.2"/>
+      <circle cx="950" cy="52" r="1.2"/><circle cx="1030" cy="52" r="1.2"/><circle cx="1110" cy="52" r="1.2"/>
+      <circle cx="90" cy="112" r="1.2"/><circle cx="250" cy="112" r="1.2"/><circle cx="950" cy="112" r="1.2"/><circle cx="1110" cy="112" r="1.2"/>
+    </g>
+
+    <!-- Subtle Twinkling Stars -->
+    <g fill="#BAE6FD">
+      <circle class="h-twinkle-1" cx="122" cy="44" r="1.4"/>
+      <circle class="h-twinkle-2" cx="294" cy="34" r="1.2"/>
+      <circle class="h-twinkle-1" cx="445" cy="28" r="1.1"/>
+      <circle class="h-twinkle-2" cx="764" cy="30" r="1.3"/>
+      <circle class="h-twinkle-1" cx="916" cy="42" r="1.2"/>
+      <circle class="h-twinkle-2" cx="1082" cy="60" r="1.5"/>
+      <circle class="h-twinkle-1" cx="62" cy="196" r="1.2"/>
+      <circle class="h-twinkle-2" cx="1142" cy="204" r="1.2"/>
+    </g>
+
+    <!-- Architectural 3D Perspective Grid Floor -->
+    <g clip-path="url(#hero-floor-clip)" opacity="0.52">
+      <g stroke="#00D4FF" stroke-opacity="0.22" stroke-width="1">
+        <line x1="600" y1="226" x2="-260" y2="390"/>
+        <line x1="600" y1="226" x2="-50" y2="390"/>
+        <line x1="600" y1="226" x2="120" y2="390"/>
+        <line x1="600" y1="226" x2="270" y2="390"/>
+        <line x1="600" y1="226" x2="400" y2="390"/>
+        <line x1="600" y1="226" x2="505" y2="390"/>
+        <line x1="600" y1="226" x2="600" y2="390"/>
+        <line x1="600" y1="226" x2="695" y2="390"/>
+        <line x1="600" y1="226" x2="800" y2="390"/>
+        <line x1="600" y1="226" x2="930" y2="390"/>
+        <line x1="600" y1="226" x2="1080" y2="390"/>
+        <line x1="600" y1="226" x2="1250" y2="390"/>
+        <line x1="600" y1="226" x2="1460" y2="390"/>
+      </g>
+      <g stroke="#3B82F6" stroke-width="1">
+        <line x1="0" x2="1200" y1="240" y2="240">
+          <animate attributeName="y1" values="238;274;382" dur="4.8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="y2" values="238;274;382" dur="4.8s" begin="0s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="stroke-opacity" values="0;0.34;0.5" dur="4.8s" begin="0s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" x2="1200" y1="240" y2="240">
+          <animate attributeName="y1" values="238;274;382" dur="4.8s" begin="-1.2s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="y2" values="238;274;382" dur="4.8s" begin="-1.2s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="stroke-opacity" values="0;0.34;0.5" dur="4.8s" begin="-1.2s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" x2="1200" y1="240" y2="240">
+          <animate attributeName="y1" values="238;274;382" dur="4.8s" begin="-2.4s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="y2" values="238;274;382" dur="4.8s" begin="-2.4s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="stroke-opacity" values="0;0.34;0.5" dur="4.8s" begin="-2.4s" repeatCount="indefinite"/>
+        </line>
+        <line x1="0" x2="1200" y1="240" y2="240">
+          <animate attributeName="y1" values="238;274;382" dur="4.8s" begin="-3.6s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="y2" values="238;274;382" dur="4.8s" begin="-3.6s" repeatCount="indefinite" keyTimes="0;0.45;1"/>
+          <animate attributeName="stroke-opacity" values="0;0.34;0.5" dur="4.8s" begin="-3.6s" repeatCount="indefinite"/>
+        </line>
+      </g>
+      <rect x="0" y="238" width="1200" height="48" fill="url(#hero-floor-fade)"/>
+    </g>
+
+    <line x1="70" y1="239" x2="1130" y2="239" stroke="url(#hero-horizon-line)" stroke-width="1.3"/>
+
+    <!-- LEFT 3D Illustration: Floating Glass Developer Workspace Card -->
+    <g class="h-float-a" transform="translate(88, 128)" opacity="0.92">
+      <!-- Shadow / Depth Layer -->
+      <rect x="10" y="12" width="142" height="96" rx="12" fill="#00D4FF" fill-opacity="0.08" stroke="#00D4FF" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Main Glass Window -->
+      <rect x="0" y="0" width="142" height="96" rx="12" fill="url(#hero-glass)" stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1.2"/>
+      <line x1="0" y1="22" x2="142" y2="22" stroke="#38BDF8" stroke-opacity="0.22"/>
+      <circle cx="14" cy="11" r="2.8" fill="#F87171"/>
+      <circle cx="24" cy="11" r="2.8" fill="#FACC15"/>
+      <circle cx="34" cy="11" r="2.8" fill="#4ADE80"/>
+      <!-- Abstract Code Lines -->
+      <rect x="14" y="34" width="46" height="5" rx="2.5" fill="#00D4FF" fill-opacity="0.8"/>
+      <rect x="66" y="34" width="54" height="5" rx="2.5" fill="#8B5CF6" fill-opacity="0.65"/>
+      <rect x="24" y="48" width="68" height="5" rx="2.5" fill="#E2E8F0" fill-opacity="0.5"/>
+      <rect x="24" y="62" width="40" height="5" rx="2.5" fill="#3B82F6" fill-opacity="0.72"/>
+      <rect x="70" y="62" width="44" height="5" rx="2.5" fill="#34D399" fill-opacity="0.7"/>
+      <rect x="14" y="76" width="84" height="5" rx="2.5" fill="#64748B" fill-opacity="0.5"/>
+      <!-- Mini Orbiting Node -->
+      <g transform="translate(132, -8)" filter="url(#hero-glow)">
+        <circle r="10" fill="#0B1120" stroke="#00D4FF" stroke-width="1.2"/>
+        <text x="0" y="3.5" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, monospace" font-size="9" font-weight="700">{}</text>
+      </g>
+    </g>
+
+    <!-- RIGHT 3D Illustration: Isometric Architecture Cube & Orbit -->
+    <g class="h-float-b" transform="translate(1042, 174)" filter="url(#hero-glow)" opacity="0.95">
+      <ellipse rx="72" ry="18" fill="none" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.1" transform="rotate(-16)"/>
+      <circle r="3.4" fill="#38BDF8">
+        <animateMotion dur="7.2s" repeatCount="indefinite" path="M -69,19 A 72,18 -16 1,1 69,-19 A 72,18 -16 1,1 -69,19"/>
+      </circle>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-5;5;-5" dur="9s" repeatCount="indefinite"/>
+        <polygon points="0,-42 38,-21 0,0 -38,-21" fill="url(#hero-cube-top)" stroke="#7DD3FC" stroke-width="1.2"/>
+        <polygon points="-38,-21 0,0 0,44 -38,23" fill="url(#hero-cube-left)" stroke="#38BDF8" stroke-width="1.1"/>
+        <polygon points="38,-21 0,0 0,44 38,23" fill="url(#hero-cube-right)" stroke="#A78BFA" stroke-width="1.1"/>
+        <polygon points="0,-20 19,-10 0,0 -19,-10" fill="none" stroke="#E0F2FE" stroke-opacity="0.7" stroke-width="0.9"/>
+        <line x1="0" y1="0" x2="0" y2="23" stroke="#E0F2FE" stroke-opacity="0.65" stroke-width="0.9"/>
+      </g>
+    </g>
+
+    <!-- CENTER: Executive Developer Identity -->
+    <!-- Company Identity Pill -->
+    <g transform="translate(600, 62)">
+      <rect x="-188" y="-15" width="376" height="30" rx="15" fill="#0B1328" fill-opacity="0.88" stroke="#00D4FF" stroke-opacity="0.42" stroke-width="1"/>
+      <circle class="h-pulse" cx="-168" cy="0" r="4" fill="#22C55E"/>
+      <text x="8" y="4" text-anchor="middle" fill="#BAE6FD" font-size="11" class="h-mono">TRINET GLOBAL TECHNOLOGY CENTRE INDIA</text>
+    </g>
+
+    <!-- Name with Subtle 3D Depth -->
+    <g text-anchor="middle">
+      <text x="603" y="152" font-size="56" fill="#020617" fill-opacity="0.85" class="h-name">SAI PRADEEP VARRY</text>
+      <text x="600" y="149" font-size="56" fill="url(#hero-name-grad)" filter="url(#hero-title-glow)" class="h-name">SAI PRADEEP VARRY</text>
+    </g>
+
+    <!-- Dynamic Professional Identity Subtitle -->
+    <text x="600" y="190" text-anchor="middle" fill="#E2E8F0" font-size="17" class="h-role">
+      Associate Benefits Support Services Analyst <tspan fill="#00D4FF">·</tspan> Full-Stack Developer <tspan fill="#8B5CF6">·</tspan> AI Enthusiast
+    </text>
+
+    <!-- Subtle Meta Line -->
+    <text x="600" y="218" text-anchor="middle" fill="#94A3B8" font-size="12" class="h-mono">
+      HYDERABAD, TELANGANA, INDIA   |   MCA (2024–2026)   |   JOINED TRINET · APR 2026
+    </text>
+
+    <!-- Minimal Glassmorphic Domain Pills -->
+    <g transform="translate(600, 286)" class="h-mono" font-size="11.5">
+      <g transform="translate(-252, 0)">
+        <rect x="-76" y="-16" width="152" height="32" rx="9" fill="#0B1328" fill-opacity="0.86" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" fill="#7DD3FC">React &amp; Node.js</text>
+      </g>
+      <g transform="translate(-84, 0)">
+        <rect x="-76" y="-16" width="152" height="32" rx="9" fill="#0B1328" fill-opacity="0.86" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" fill="#93C5FD">APIs &amp; MongoDB</text>
+      </g>
+      <g transform="translate(84, 0)">
+        <rect x="-76" y="-16" width="152" height="32" rx="9" fill="#0B1328" fill-opacity="0.86" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" fill="#C4B5FD">AI &amp; Automation</text>
+      </g>
+      <g transform="translate(252, 0)">
+        <rect x="-76" y="-16" width="152" height="32" rx="9" fill="#0B1328" fill-opacity="0.86" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="0" y="4" text-anchor="middle" fill="#BAE6FD">Benefits Tech</text>
+      </g>
+    </g>
+
+    <!-- Bottom Signature -->
+    <text x="600" y="346" text-anchor="middle" fill="#64748B" font-size="11.5" class="h-mono">
+      “Code. Create. Learn. Evolve.”
+    </text>
+
+    <!-- Subtle Crisp Border -->
+    <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="url(#hero-border)" stroke-width="1.8"/>
+  </g>
+</svg>

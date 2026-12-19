@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" width="1200" height="20" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#00D4FF" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.5"/>
+      <stop offset="72%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="9" width="1200" height="1.5" fill="url(#div-line)"/>
+  <rect x="-220" y="8.5" width="220" height="2.5" rx="1.25" fill="url(#div-sweep)">
+    <animate attributeName="x" values="-220;1200" dur="5.2s" repeatCount="indefinite"/>
+  </rect>
+  <polygon points="600,5 605,10 600,15 595,10" fill="#070C1B" stroke="#38BDF8" stroke-width="1.2"/>
+</svg>

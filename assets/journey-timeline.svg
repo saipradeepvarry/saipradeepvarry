@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 264" width="1120" height="264" role="img" aria-label="My Journey in Technology timeline from 2021 to 2026">
+  <defs>
+    <linearGradient id="jn-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A18"/>
+      <stop offset="100%" stop-color="#0D1429"/>
+    </linearGradient>
+    <linearGradient id="jn-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="35%" stop-color="#3B82F6"/>
+      <stop offset="70%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="jn-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="jn-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .jn-yr { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; font-weight: 700; font-size: 13px; letter-spacing: 0.8px; }
+      .jn-t { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-weight: 700; font-size: 14px; }
+      .jn-d { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 11.8px; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="1112" height="256" rx="18" fill="url(#jn-bg)" stroke="url(#jn-border)" stroke-width="1.3"/>
+
+  <!-- Horizontal Connecting Track -->
+  <line x1="145" y1="74" x2="975" y2="74" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="145" y1="74" x2="975" y2="74" stroke="url(#jn-line)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Animated Energy Pulse -->
+  <circle cx="145" cy="74" r="5" fill="#E0F2FE" filter="url(#jn-glow)">
+    <animate attributeName="cx" values="145;975;145" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Milestone 1: 2021 -->
+  <g transform="translate(145, 0)">
+    <circle cx="0" cy="74" r="14" fill="#0B1328" stroke="#00D4FF" stroke-width="2"/>
+    <circle cx="0" cy="74" r="5" fill="#00D4FF"/>
+    <text x="0" y="44" text-anchor="middle" fill="#00D4FF" class="jn-yr">2021</text>
+    <rect x="-112" y="106" width="224" height="124" rx="12" fill="#0B1328" stroke="#00D4FF" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="0" y="136" text-anchor="middle" fill="#F8FAFC" class="jn-t">Computer Science Foundation</text>
+    <text x="0" y="162" text-anchor="middle" fill="#CBD5E1" class="jn-d">Started B.Sc Computer Science</text>
+    <text x="0" y="181" text-anchor="middle" fill="#94A3B8" class="jn-d">(MPCS) at Dr. B.R. Ambedkar</text>
+    <text x="0" y="200" text-anchor="middle" fill="#94A3B8" class="jn-d">University, Srikakulam.</text>
+  </g>
+
+  <!-- Milestone 2: 2024 -->
+  <g transform="translate(422, 0)">
+    <circle cx="0" cy="74" r="14" fill="#0B1328" stroke="#3B82F6" stroke-width="2"/>
+    <circle cx="0" cy="74" r="5" fill="#3B82F6"/>
+    <text x="0" y="44" text-anchor="middle" fill="#60A5FA" class="jn-yr">2024</text>
+    <rect x="-112" y="106" width="224" height="124" rx="12" fill="#0B1328" stroke="#3B82F6" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="0" y="136" text-anchor="middle" fill="#F8FAFC" class="jn-t">Advancing to MCA</text>
+    <text x="0" y="162" text-anchor="middle" fill="#CBD5E1" class="jn-d">Completed B.Sc and began</text>
+    <text x="0" y="181" text-anchor="middle" fill="#94A3B8" class="jn-d">Master of Computer Applications</text>
+    <text x="0" y="200" text-anchor="middle" fill="#94A3B8" class="jn-d">at Aditya University, Kakinada.</text>
+  </g>
+
+  <!-- Milestone 3: 2025 -->
+  <g transform="translate(698, 0)">
+    <circle cx="0" cy="74" r="14" fill="#0B1328" stroke="#8B5CF6" stroke-width="2"/>
+    <circle cx="0" cy="74" r="5" fill="#8B5CF6"/>
+    <text x="0" y="44" text-anchor="middle" fill="#A78BFA" class="jn-yr">2025</text>
+    <rect x="-112" y="106" width="224" height="124" rx="12" fill="#0B1328" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="0" y="136" text-anchor="middle" fill="#F8FAFC" class="jn-t">Full-Stack &amp; AI Projects</text>
+    <text x="0" y="162" text-anchor="middle" fill="#CBD5E1" class="jn-d">Built full-stack web &amp; AI apps</text>
+    <text x="0" y="181" text-anchor="middle" fill="#94A3B8" class="jn-d">and completed MERN internship</text>
+    <text x="0" y="200" text-anchor="middle" fill="#94A3B8" class="jn-d">(Edunet / EY GDS / AICTE).</text>
+  </g>
+
+  <!-- Milestone 4: 2026 -->
+  <g transform="translate(975, 0)">
+    <circle cx="0" cy="74" r="16" fill="#0B1328" stroke="#22C55E" stroke-width="2.2">
+      <animate attributeName="r" values="15;18;15" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="74" r="6" fill="#22C55E"/>
+    <text x="0" y="44" text-anchor="middle" fill="#4ADE80" class="jn-yr">2026 · NOW</text>
+    <rect x="-112" y="106" width="224" height="124" rx="12" fill="#0B1328" stroke="#22C55E" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="0" y="136" text-anchor="middle" fill="#F8FAFC" class="jn-t">Career Launch at TriNet</text>
+    <text x="0" y="162" text-anchor="middle" fill="#CBD5E1" class="jn-d">Completed MCA and joined</text>
+    <text x="0" y="181" text-anchor="middle" fill="#94A3B8" class="jn-d">TriNet Global Technology Centre</text>
+    <text x="0" y="200" text-anchor="middle" fill="#86EFAC" class="jn-d">India on 27 April 2026.</text>
+  </g>
+</svg>

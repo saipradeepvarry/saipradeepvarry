@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 126" width="1200" height="126" role="img" aria-label="Footer wave banner">
+  <defs>
+    <linearGradient id="ft-w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="ft-w2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="ft-w3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#0B1328"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#ft-w2)">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,42 C240,78 460,12 720,46 C940,74 1080,20 1200,44 L1200,126 L0,126 Z;
+              M0,56 C240,16 460,82 720,38 C940,12 1080,74 1200,52 L1200,126 L0,126 Z;
+              M0,42 C240,78 460,12 720,46 C940,74 1080,20 1200,44 L1200,126 L0,126 Z"/>
+  </path>
+  <path fill="url(#ft-w1)">
+    <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+      values="M0,62 C260,28 500,90 760,54 C960,26 1100,76 1200,58 L1200,126 L0,126 Z;
+              M0,48 C260,88 500,26 760,66 C960,92 1100,32 1200,62 L1200,126 L0,126 Z;
+              M0,62 C260,28 500,90 760,54 C960,26 1100,76 1200,58 L1200,126 L0,126 Z"/>
+  </path>
+  <path fill="url(#ft-w3)">
+    <animate attributeName="d" dur="8.5s" repeatCount="indefinite"
+      values="M0,82 C300,58 600,98 900,72 C1060,58 1140,76 1200,78 L1200,126 L0,126 Z;
+              M0,74 C300,98 600,56 900,82 C1060,94 1140,66 1200,72 L1200,126 L0,126 Z;
+              M0,82 C300,58 600,98 900,72 C1060,58 1140,76 1200,78 L1200,126 L0,126 Z"/>
+  </path>
+
+  <text x="600" y="106" text-anchor="middle" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2">
+    SAI PRADEEP VARRY  ·  HYDERABAD, INDIA  ·  “CODE. CREATE. LEARN. EVOLVE.”
+  </text>
+</svg>

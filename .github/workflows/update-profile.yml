@@ -1,0 +1,56 @@
+name: Auto-Update Profile, Tenure & Projects
+
+on:
+  schedule:
+    # 18:35 UTC = 00:05 IST daily (flips employment tenure accurately) + every 6 hours
+    - cron: "35 18 * * *"
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "featured-projects.json"
+      - "scripts/update-readme.mjs"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync employment duration, GitHub repos, stats SVGs & activity feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/update-readme.mjs
+
+      - name: Commit & Push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/stats-dashboard.svg assets/experience-timeline.svg assets/project-cards/
+          if git diff --cached --quiet; then
+            echo "No profile updates detected."
+          else
+            git commit -m "chore(profile): auto-sync tenure, projects, stats & activity"
+            git pull --rebase origin main
+            git push origin main
+          fi

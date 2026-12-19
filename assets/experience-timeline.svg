@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 416" width="980" height="416" role="img" aria-label="Career Experience Timeline for Sai Pradeep Varry">
+  <defs>
+    <linearGradient id="ex-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B1A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="ex-rail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="ex-card-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.78"/>
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.6"/>
+    </linearGradient>
+    <filter id="ex-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .ex-co { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-weight: 800; font-size: 19px; }
+      .ex-role { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-weight: 600; font-size: 14px; }
+      .ex-body { font-family: 'Segoe UI', -apple-system, Roboto, sans-serif; font-size: 12.6px; }
+      .ex-mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; font-size: 11px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Vertical Animated Connecting Line -->
+  <line x1="48" y1="42" x2="48" y2="374" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="48" y1="42" x2="48" y2="374" stroke="url(#ex-rail)" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="48" cy="42" r="4.5" fill="#E0F2FE" filter="url(#ex-glow)">
+    <animate attributeName="cy" values="42;374;42" dur="7.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: TriNet -->
+  <circle cx="48" cy="56" r="14" fill="#070C1B" stroke="#00D4FF" stroke-width="2.2">
+    <animate attributeName="r" values="13;16;13" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="48" cy="56" r="5.5" fill="#22C55E"/>
+
+  <!-- Card 1: TriNet Global Technology Centre India -->
+  <g transform="translate(86, 16)">
+    <rect x="6" y="6" width="874" height="232" rx="16" fill="#00D4FF" fill-opacity="0.06"/>
+    <rect x="0" y="0" width="876" height="232" rx="16" fill="url(#ex-bg)" stroke="url(#ex-card-border)" stroke-width="1.5"/>
+
+    <!-- Top Strip -->
+    <text x="28" y="38" fill="#F8FAFC" class="ex-co">TriNet Global Technology Centre India</text>
+    <text x="28" y="62" fill="#7DD3FC" class="ex-role">Associate Benefits Support Services Analyst</text>
+
+    <!-- Status + Duration Pill -->
+    <g transform="translate(570, 20)">
+      <rect width="278" height="52" rx="12" fill="#0B1328" stroke="#22C55E" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="18" cy="19" r="3.6" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="30" y="23" fill="#86EFAC" class="ex-mono">CURRENT · 27 APR 2026 – PRESENT</text>
+      <text x="18" y="42" fill="#E2E8F0" class="ex-mono">Tenure: 0 years, 7 months, 22 days</text>
+    </g>
+
+    <line x1="28" y1="84" x2="848" y2="84" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Domain & Location Tags -->
+    <g transform="translate(28, 106)" class="ex-mono">
+      <rect x="0" y="-12" width="224" height="22" rx="11" fill="#00D4FF" fill-opacity="0.12" stroke="#00D4FF" stroke-opacity="0.4"/>
+      <text x="112" y="3" text-anchor="middle" fill="#7DD3FC">RETIREMENT SERVICES &amp; BENEFITS</text>
+
+      <rect x="236" y="-12" width="212" height="22" rx="11" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.4"/>
+      <text x="342" y="3" text-anchor="middle" fill="#93C5FD">HYDERABAD, TELANGANA, IN</text>
+
+      <rect x="460" y="-12" width="174" height="22" rx="11" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6" stroke-opacity="0.4"/>
+      <text x="547" y="3" text-anchor="middle" fill="#C4B5FD">SALESFORCE WORKFLOWS</text>
+    </g>
+
+    <!-- Verified Responsibilities (2 Columns) -->
+    <g transform="translate(28, 144)" class="ex-body" fill="#CBD5E1">
+      <circle cx="5" cy="-4" r="2.6" fill="#00D4FF"/>
+      <text x="16" y="0">Business process &amp; customer support operations</text>
+
+      <circle cx="5" cy="22" r="2.6" fill="#00D4FF"/>
+      <text x="16" y="26">Salesforce-based case management &amp; tracking</text>
+
+      <circle cx="5" cy="48" r="2.6" fill="#00D4FF"/>
+      <text x="16" y="52">Benefits administration workflows</text>
+
+      <circle cx="430" cy="-4" r="2.6" fill="#8B5CF6"/>
+      <text x="441" y="0">401(k) &amp; retirement-related process exposure</text>
+
+      <circle cx="430" cy="22" r="2.6" fill="#8B5CF6"/>
+      <text x="441" y="26">Data analysis, operational accuracy &amp; documentation</text>
+
+      <circle cx="430" cy="48" r="2.6" fill="#8B5CF6"/>
+      <text x="441" y="52">Cross-team collaboration &amp; problem-solving</text>
+    </g>
+
+    <text x="848" y="216" text-anchor="end" fill="#64748B" class="ex-mono" font-size="9.5">Auto-updated daily · As of 2026-12-19 (IST)</text>
+  </g>
+
+  <!-- Node 2: Explorers Company -->
+  <circle cx="48" cy="316" r="12" fill="#070C1B" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="48" cy="316" r="4.5" fill="#A78BFA"/>
+
+  <!-- Card 2: Explorers Company Pvt. Ltd. -->
+  <g transform="translate(86, 270)">
+    <rect x="0" y="0" width="876" height="128" rx="16" fill="url(#ex-bg)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.3"/>
+    <text x="28" y="38" fill="#F8FAFC" class="ex-co" font-size="17.5">Explorers Company Pvt. Ltd.</text>
+    <text x="28" y="61" fill="#C4B5FD" class="ex-role">Frontend Developer Intern</text>
+    <rect x="708" y="24" width="140" height="24" rx="12" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6" stroke-opacity="0.42"/>
+    <text x="778" y="40" text-anchor="middle" fill="#D8B4FE" class="ex-mono">INTERNSHIP</text>
+
+    <line x1="28" y1="76" x2="848" y2="76" stroke="#1E293B" stroke-width="1"/>
+    <g transform="translate(28, 102)" class="ex-body" fill="#CBD5E1">
+      <circle cx="5" cy="-4" r="2.6" fill="#8B5CF6"/>
+      <text x="16" y="0">Contributed to responsive frontend web development and user interface implementation.</text>
+    </g>
+  </g>
+</svg>

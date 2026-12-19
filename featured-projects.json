@@ -1,0 +1,128 @@
+{
+  "username": "saipradeepvarry",
+  "displayName": "Sai Pradeep Varry",
+  "employment": {
+    "company": "TriNet Global Technology Centre India",
+    "role": "Associate Benefits Support Services Analyst",
+    "domain": "Retirement Services & Benefits",
+    "location": "Hyderabad, Telangana, India",
+    "startDate": "2026-04-27"
+  },
+  "maxDynamicCards": 6,
+  "maxLatestRows": 8,
+  "maxActivityItems": 6,
+  "newRepoDays": 30,
+  "excludeRepos": [
+    "saipradeepvarry"
+  ],
+  "featured": [
+    {
+      "name": "Realtime Collaboration Tool",
+      "repoUrl": "https://github.com/saipradeepvarry/Realtime_Collaboration_Tool",
+      "liveUrl": "https://realtime-collaboration-tool-ltjh.vercel.app/",
+      "image": "https://res.cloudinary.com/djlhr4ycg/image/upload/v1760348569/Screenshot_2025-10-13_151219_adqslx.png",
+      "categories": ["Full Stack"],
+      "tech": ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.IO"],
+      "description": "Real-time collaborative application with room-based collaboration and backend functionality."
+    },
+    {
+      "name": "AgroTech AI",
+      "repoUrl": "",
+      "liveUrl": "",
+      "image": "./assets/project-previews/agrotech-ai.svg",
+      "categories": ["Full Stack", "AI / Machine Learning"],
+      "tech": ["React.js", "Express.js", "MongoDB Atlas", "Google Gemini AI", "Mapbox GL"],
+      "description": "AI-powered agricultural web application combining Gemini AI guidance with spatial mapping."
+    },
+    {
+      "name": "Vision4MedAI",
+      "repoUrl": "",
+      "liveUrl": "",
+      "image": "./assets/project-previews/vision4medai.svg",
+      "categories": ["AI / Machine Learning", "Academic Projects"],
+      "tech": ["AI", "Healthcare"],
+      "description": "AI-oriented healthcare project exploring intelligent medical assistance workflows."
+    },
+    {
+      "name": "Digital Health Records",
+      "repoUrl": "",
+      "liveUrl": "",
+      "image": "./assets/project-previews/digital-health-records.svg",
+      "categories": ["Web Applications", "Academic Projects"],
+      "tech": ["Web App", "Healthcare"],
+      "description": "Digital healthcare information management project."
+    },
+    {
+      "name": "Blood Donation Finder",
+      "repoUrl": "",
+      "liveUrl": "",
+      "image": "./assets/project-previews/blood-donation-finder.svg",
+      "categories": ["Web Applications", "Academic Projects"],
+      "tech": ["Web App", "Community"],
+      "description": "Platform designed to connect blood donors and people looking for blood donations."
+    },
+    {
+      "name": "Student Attendance Manager",
+      "repoUrl": "",
+      "liveUrl": "",
+      "image": "./assets/project-previews/student-attendance-manager.svg",
+      "categories": ["Web Applications", "Academic Projects"],
+      "tech": ["Web App", "Education"],
+      "description": "Application for managing student attendance."
+    },
+    {
+      "name": "AI Career Portal",
+      "repoUrl": "",
+      "liveUrl": "",
+      "image": "./assets/project-previews/ai-career-portal.svg",
+      "categories": ["AI / Machine Learning", "Full Stack"],
+      "tech": ["AI", "Career Tech"],
+      "description": "AI-oriented career and professional development platform."
+    },
+    {
+      "name": "CommunionHub",
+      "repoUrl": "",
+      "liveUrl": "https://communionhub-indol.vercel.app/",
+      "image": "https://res.cloudinary.com/djlhr4ycg/image/upload/v1760075738/Screenshot_2025-10-10_112508_wfavtx.png",
+      "categories": ["Web Applications"],
+      "tech": ["React.js", "Web App"],
+      "description": "Community platform connecting people through events and discussions."
+    },
+    {
+      "name": "Tourism Course",
+      "repoUrl": "",
+      "liveUrl": "https://explorescompany.netlify.app/",
+      "image": "https://res.cloudinary.com/djlhr4ycg/image/upload/v1760075432/Screenshot_2025-10-10_111319_pdp0a9.png",
+      "categories": ["Web Applications"],
+      "tech": ["Frontend", "Responsive UI"],
+      "description": "Interactive tourism web application built during frontend internship."
+    },
+    {
+      "name": "Time Zone Converter",
+      "repoUrl": "",
+      "liveUrl": "https://time-zone-converter-jade.vercel.app/",
+      "image": "https://res.cloudinary.com/djlhr4ycg/image/upload/v1733667040/Screenshot_2024-12-08_194025_rjbjve.png",
+      "categories": ["Web Applications"],
+      "tech": ["JavaScript", "Web Utility"],
+      "description": "Utility for instant time comparison and conversion across global time zones."
+    },
+    {
+      "name": "69 Trips",
+      "repoUrl": "",
+      "liveUrl": "https://tripplannercompany.vercel.app/",
+      "image": "https://res.cloudinary.com/djlhr4ycg/image/upload/v1733664536/Screenshot_2024-12-08_185746_zvmiqr.png",
+      "categories": ["Web Applications"],
+      "tech": ["Web App", "Travel UI"],
+      "description": "Travel planning web application for organizing itineraries."
+    },
+    {
+      "name": "ToDo Application",
+      "repoUrl": "",
+      "liveUrl": "https://todosapp79.ccbp.tech/",
+      "image": "https://res.cloudinary.com/djlhr4ycg/image/upload/v1733666164/Screenshot_2024-12-08_192547_wnhjln.png",
+      "categories": ["Web Applications"],
+      "tech": ["JavaScript", "Task Manager"],
+      "description": "Clean daily task manager for organizing personal workflows."
+    }
+  ]
+}
