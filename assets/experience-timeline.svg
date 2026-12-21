@@ -55,7 +55,7 @@
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
       </circle>
       <text x="30" y="23" fill="#86EFAC" class="ex-mono">CURRENT · 27 APR 2026 – PRESENT</text>
-      <text x="18" y="42" fill="#E2E8F0" class="ex-mono">Tenure: 0 years, 7 months, 24 days</text>
+      <text x="18" y="42" fill="#E2E8F0" class="ex-mono">Tenure: 0 years, 7 months, 25 days</text>
     </g>
 
     <line x1="28" y1="84" x2="848" y2="84" stroke="#1E293B" stroke-width="1"/>
@@ -93,7 +93,7 @@
       <text x="441" y="52">Cross-team collaboration &amp; problem-solving</text>
     </g>
 
-    <text x="848" y="216" text-anchor="end" fill="#64748B" class="ex-mono" font-size="9.5">Auto-updated daily · As of 2026-12-21 (IST)</text>
+    <text x="848" y="216" text-anchor="end" fill="#64748B" class="ex-mono" font-size="9.5">Auto-updated daily · As of 2026-12-22 (IST)</text>
   </g>
 
   <!-- Node 2: Explorers Company -->
