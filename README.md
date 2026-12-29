@@ -48,7 +48,7 @@ Outside my day-to-day operations work in the Retirement Services and Benefits do
 ## Professional Experience
 
 <!-- DURATION:START -->
-**Current Tenure at TriNet Global Technology Centre India:** `0 years, 8 months, 2 days` *(since 27 April 2026 · 246 days · auto-updated daily as of 2026-12-29 IST)*
+**Current Tenure at TriNet Global Technology Centre India:** `0 years, 8 months, 3 days` *(since 27 April 2026 · 247 days · auto-updated daily as of 2026-12-30 IST)*
 <!-- DURATION:END -->
 
 <p align="center">
